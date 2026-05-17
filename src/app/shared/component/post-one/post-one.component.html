@@ -1,0 +1,20 @@
+
+
+<ul class="list-group">
+    <li *ngFor="let post of postsArr"
+     class="list-group-item d-flex justify-content-between">
+        <strong>
+            {{post.title}}
+        </strong>
+        <div class="">
+             <button mat-mini-fab color="primary" class="mr-2">
+              <mat-icon>edit</mat-icon>
+            </button>
+             <button mat-mini-fab color="warn" 
+             (click)="onRemove(post.id)"
+             >
+              <mat-icon>delete</mat-icon>
+            </button>
+        </div>
+    </li>
+</ul>
